@@ -1,0 +1,23 @@
+import { Navbar } from '@/components/Navbar'
+import { Hero } from '@/components/Hero'
+import { TrustBar } from '@/components/TrustBar'
+import { FeaturedProducts } from '@/components/FeaturedProducts'
+import { CategoriesBento } from '@/components/CategoriesBento'
+import { SocialProof } from '@/components/SocialProof'
+import { Newsletter } from '@/components/Newsletter'
+import { Footer } from '@/components/Footer'
+
+export default function Home() {
+  return (
+    <main className="min-h-screen">
+      <Navbar />
+      <Hero />
+      <TrustBar />
+      <FeaturedProducts />
+      <CategoriesBento />
+      <SocialProof />
+      <Newsletter />
+      <Footer />
+    </main>
+  )
+}
